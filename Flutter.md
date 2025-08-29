@@ -22,9 +22,8 @@ Além disso, a parte inferior do app possui uma homebar utilizada para retornar 
 ## Tela de Login:
 
 ```csharp
-
 import 'package:flutter/material.dart';
-import 'package:dbc_projetos/telainicio.dart';
+import 'package:filmes_dbc/telainicio.dart';
 
 void main() {
   runApp(const MyApp());
@@ -178,6 +177,8 @@ class HomeScreen extends StatelessWidget {
     return Scaffold(
       backgroundColor: Colors.black,
       bottomNavigationBar: BottomNavigationBar(
+        showSelectedLabels: false,
+        showUnselectedLabels: false,
         backgroundColor: Colors.white,
         selectedItemColor: Colors.black,
         unselectedItemColor: Colors.grey,
@@ -254,7 +255,7 @@ class HomeScreen extends StatelessWidget {
 
               // Banner
               Container(
-                height: 250,
+                height: 195,
                 decoration: BoxDecoration(
                   color: Colors.grey[800],
                   borderRadius: BorderRadius.circular(12),
@@ -268,9 +269,12 @@ class HomeScreen extends StatelessWidget {
                     ),
                     const SizedBox(width: 16),
                     Expanded(
-                      child: Image.network(
-                        'imagens/tlou_2.jpg',
+                      child: ClipRRect(
+                        borderRadius: BorderRadius.circular(12.0),
+                        child: Image.asset(
+                        'assets/tlou2.jpg',
                         fit: BoxFit.cover,
+                        )
                       ),
                     )
                   ],
@@ -297,19 +301,19 @@ class HomeScreen extends StatelessWidget {
                   children: [
                     movieCard(
                       image:
-                          'imagens/Central_do_Brasil.jpg',
+                          'assets/Central_do_Brasil.jpg',
                       title: 'Central do Brasil',
                       subtitle: 'Filme Brasileiro',
                     ),
                     movieCard(
                       image:
-                          'imagens/Oppenheimer.jpg',
+                          'assets/Oppenheimer.jpg',
                       title: 'Oppenheimer',
                       subtitle: 'Escolha Extra',
                     ),
                     movieCard(
                       image:
-                          'imagens/o_show_de_truman.jpg',
+                          'assets/o_show_de_truman.jpg',
                       title: 'O show de Truman',
                       subtitle: 'Filme Reflexivo',
                     ),
@@ -357,7 +361,6 @@ class HomeScreen extends StatelessWidget {
     );
   }
 }
-
 ```
 
 Este segundo código é responsável por mostrar a tela principal do app depois que o usuário faz o login. Ele começa com a classe Inicial, que também é um StatelessWidget, porém, é criado outro MaterialApp. Dentro do código, a tela principal mesmo é o HomeScreen. Ela também é Stateless e usa um Scaffold com fundo preto. A parte inferior da tela tem uma BottomNavigationBar, que serve como um menu fixo com quatro ícones: favoritos, histórico, home e perfil. Os botões estão ali prontos, com estilo e tudo, mas ainda não fazem nada quando clicados (Ainda preciso implementar a navegação entre as páginas quanto a esses botões).
@@ -380,6 +383,11 @@ Mais abaixo, próximo ao fim da tela, temos o campo de “Filmes utilizados”, 
 Pedimos ajuda para a professora Nivia e ela também não conseguiu puxar os scripts e nos recomendou colocar os arquivos principais em .TXT e enviar no repositório.
 
 2. Também não foi possivel colocar o video de funcionamento do flutter no github pois meu pc não aguenta a instalação do android studio (Ele começou a desligar sozinho no meio da instalação 😰).
+
+# Informações Importantes 2.0!!!
+
+Corrigimos o problema com o github e agora só falta gravar o vídeo e o JSON.
+
 
 
 

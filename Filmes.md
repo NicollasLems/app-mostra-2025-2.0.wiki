@@ -22,7 +22,7 @@ Nessa página é possível visualizar as imagens das capas dos filmes apresentad
 - Textos: <br> Utilizados nos tipos e nomes dos filmes. Assim como nos botões e barras de pesquisa.
 - Barra inferior: <br> Utilizada de atalho para o usuário voltar à tela inicial.
 
-![image](https://github.com/user-attachments/assets/6535989a-d42c-4abd-afd0-edc9ba9af90c)
+<img width="265" height="531" alt="image" src="https://github.com/user-attachments/assets/295cbc13-0321-4fd4-a821-6db9cc4d32c9" />
 
 # 3 - Páginas dos filmes
 
@@ -34,18 +34,22 @@ As páginas dos filmes seguem um mesmo padrão, a única coisa que realmente alt
 - Imagens: <br> Utilizadas na foto de capa e nas fotos dos filmes.
 - Texto: <br> Utilizados nas informações gerais sobre os filmes e sinopses.
 
-![image](https://github.com/user-attachments/assets/6d2cd0b8-0518-467f-b415-7158978374ee)
-![image](https://github.com/user-attachments/assets/c876db9c-b210-4f05-bafe-cd63152603a5)
+<img width="255" height="532" alt="image" src="https://github.com/user-attachments/assets/90cc8212-dbb4-4c7e-ad57-9f0cf84ecd03" />
+<img width="267" height="534" alt="image" src="https://github.com/user-attachments/assets/262bbdca-715b-4f04-952f-d27fe6ea2a0c" />
+<img width="255" height="532" alt="image" src="https://github.com/user-attachments/assets/f7024578-0835-4c73-a053-5fa9af44ac4b" /> <br>
 
-![image](https://github.com/user-attachments/assets/a6d4b06c-af41-4c90-8566-72c24c78650b)
-![image](https://github.com/user-attachments/assets/8ac6fa36-a87c-45d5-93ed-10af7c7bc782)
+<img width="262" height="533" alt="image" src="https://github.com/user-attachments/assets/d17ea39a-9e46-4ca3-b6e3-c080368f025c" />
+<img width="258" height="528" alt="image" src="https://github.com/user-attachments/assets/46250677-04c6-4434-8927-1b6280ed31e4" />
+<img width="264" height="542" alt="image" src="https://github.com/user-attachments/assets/51cd705c-55f6-4678-9727-2aa1e8a705c7" /> <br>
 
-![image](https://github.com/user-attachments/assets/6847efd6-285d-46c5-b880-cc6ed94e17ae)
-![image](https://github.com/user-attachments/assets/38e34979-c574-48fb-beb2-8921b6ad6799)
+<img width="255" height="531" alt="image" src="https://github.com/user-attachments/assets/85a90a0d-815c-4e3d-9ea9-30c716803e34" />
+<img width="266" height="532" alt="image" src="https://github.com/user-attachments/assets/6162e8ba-52af-47d5-98e7-2d7ad6385d57" />
+<img width="254" height="527" alt="image" src="https://github.com/user-attachments/assets/93b1d07f-cfc3-432f-be84-09bda20f4785" />
+
 
 # 4 - Mapa de navegação
 
 No mapa de navegação, podemos ver como funcionam as transições de uma página à outra, os métodos de entrada e saída delas. Ao clicar em "entrar", o usuário é levado para a página principal. Nesta, é possível clicar em um dos três filmes, que levam as suas respectivas páginas. As três possuem o mesmo formato, sendo que a única coisa diferente entre as três, é o conteúdo. Logo, em cada página dos filmes, existem dois botões de retorno para a tela principal: O nome do aplicativo e o ícone de casa na barra inferior.
 
-![image](https://github.com/user-attachments/assets/a44c6c5a-e404-441b-a0d0-28ffdca3d388)
+<img width="419" height="483" alt="image" src="https://github.com/user-attachments/assets/1768ee5a-2137-40a5-8831-dd6278ea3606" />
 
